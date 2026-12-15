@@ -1,5 +1,7 @@
 # Seasonal Baselines and Time-Series Foundation Models for Electricity Load
 
+**Preprint:** [How Seasonal Reference Choice Changes the Apparent Gains of Chronos Models in Electricity Load Forecasting](https://arxiv.org/abs/2611.29653) (arXiv:2611.29653)
+
 How much of a foundation model's reported advantage depends on the seasonal baseline it is compared against? This project keeps the model forecasts fixed, changes only the reference baseline, and measures how far the conclusion moves.
 
 ## Main study: seasonal-baseline sensitivity
